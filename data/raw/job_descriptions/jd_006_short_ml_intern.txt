@@ -1,0 +1,5 @@
+Job Title: Machine Learning Intern
+Role Family: Data Science | Level: Entry | Location: Remote (remote)
+
+Short Role Summary: ML Intern working on tabular classification and data cleaning.
+Must-have: Python, pandas, scikit-learn, SQL, Git.

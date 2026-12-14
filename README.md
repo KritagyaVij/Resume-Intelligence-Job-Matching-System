@@ -3,8 +3,8 @@
 > **Advisory Signal Notice:** This NLP-powered decision-support application extracts skills and compares resumes against job descriptions to surface skill overlap, missing listed skills, and supporting text evidence. Match scores are **advisory signals** and must **never** be treated as calibrated probabilities of suitability or used for automated hiring decisions.
 
 ## Project Status
-- **Current Milestone:** Week 1, Day 1 — Repository Scaffolding, Environment, Privacy Rules, & Database Foundation.
-- See [docs/4_week_roadmap.md](docs/4_week_roadmap.md) for the full 20-day implementation plan.
+- **Current Milestone:** Week 1, Day 2 — Privacy-Safe Synthetic Sample Corpus & Provenance Documentation.
+- See [docs/4_week_roadmap.md](docs/4_week_roadmap.md) for the full 20-day implementation plan and [docs/data_privacy_notes.md](docs/data_privacy_notes.md) for corpus provenance.
 
 ## Repository Structure
 ```text

@@ -1,0 +1,6 @@
+Job Title: Applied AI / Semantic Search Engineer
+Role Family: ML Engineering | Level: Mid | Location: Remote (remote)
+
+Role Overview: Design semantic matching, embedding retrieval, and explainable ranking systems.
+Required Stack: Python, Hugging Face Transformers, sentence-transformers, scikit-learn, FastAPI, Docker.
+Bonus: PostgreSQL, Streamlit, Kubernetes, and evaluation benchmark design.

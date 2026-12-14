@@ -1,0 +1,6 @@
+Job Title: Analytics Engineer
+Role Family: Data Engineering | Level: Mid | Location: Hyderabad, IN (hybrid)
+
+Role Overview: Own modular data transformations between raw warehouse tables and BI dashboards.
+Required Skills: SQL, dbt, Snowflake, Airflow, Python, PostgreSQL, Git.
+Responsibilities: Build tested dbt models, orchestrate DAGs in Airflow, and partner with Data Analysts.

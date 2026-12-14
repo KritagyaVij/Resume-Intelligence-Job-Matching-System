@@ -1,0 +1,9 @@
+Job Title: Junior Data Analyst
+Role Family: Data Analytics | Level: Entry | Location: Mumbai, IN (onsite)
+
+Role Overview: Entry-level Data Analyst supporting commercial reporting, funnel tracking, and experiment analysis.
+Requirements:
+- Proficiency in SQL and PostgreSQL for querying transactional tables.
+- Experience building dashboards in Tableau or Power BI and analyzing data in Microsoft Excel.
+- Working knowledge of Python and pandas for data cleaning and A/B testing analysis.
+- Bachelor's degree in Statistics, Computer Science, Economics, or related quantitative field.
